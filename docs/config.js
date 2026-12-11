@@ -1,2 +1,5 @@
-// Public browser configuration ONLY. Never insert a service-role or secret key here.
-window.SOCIAL_LAB = { url: '', publishableKey: '', turnstileSiteKey: '' };
+window.SOCIAL_LAB = {
+  url: 'https://rdkfkvjdqmoqfafdyaku.supabase.co',
+  publishableKey: "sb_publishable_sbghlAr5K1yMAaYY4ZNzHA_W6qi41Ou",
+  turnstileSiteKey: ''
+};
