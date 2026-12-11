@@ -1,0 +1,30 @@
+name: Approved news metadata
+on:
+  workflow_dispatch:
+    inputs:
+      test_only:
+        description: 'Insert a clearly labeled synthetic test item instead of fetching RSS'
+        type: boolean
+        default: true
+  schedule:
+    - cron: '27 */6 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: sociallab-news
+  cancel-in-progress: false
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/fetch_news.py
+        env:
+          LAB_SUPABASE_URL: ${{ secrets.LAB_SUPABASE_URL }}
+          LAB_PUBLISHABLE_KEY: ${{ secrets.LAB_PUBLISHABLE_KEY }}
+          LAB_NEWS_INGEST_KEY: ${{ secrets.LAB_NEWS_INGEST_KEY }}
+          LAB_NEWS_TEST_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.test_only && 'true' || 'false' }}
