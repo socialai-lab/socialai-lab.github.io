@@ -1,0 +1,25 @@
+name: Cloud research protocol checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  protocol:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: test-only
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGPASSWORD: test-only
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check docs/workspace.js && node --check docs/experience.js && node --check docs/taxonomy.js && node --check docs/world.js && node --check docs/world-catalog.js && node --check docs/world-land.js
+      - run: psql -h localhost -U postgres -v ON_ERROR_STOP=1 -f supabase/bootstrap_test.sql -f supabase/setup.sql -f supabase/test.sql -f supabase/community_upgrade.sql -f supabase/news_ingestion.sql -f supabase/community_test.sql -f supabase/world_upgrade.sql -f supabase/world_test.sql
+      - run: python -m py_compile scripts/*.py
