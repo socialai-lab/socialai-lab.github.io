@@ -1,14 +1,1904 @@
 [
- {"id":"Sports","zh":"体育","topics":[["NBA","NBA"],["CBA","CBA"],["EuroLeague","欧洲篮球"],["FIBA","国际篮球"],["WNBA","WNBA"],["NCAA","大学体育"],["Other basketball","其他篮球"],["Football","足球"],["Tennis","网球"],["Motorsport","赛车"],["Athletics","田径"],["Other sports","其他体育"]]},
- {"id":"Science","zh":"科学","topics":[["Physics","物理"],["Space","航天"],["Biology","生命科学"],["Earth science","地球科学"]]},
- {"id":"Technology","zh":"科技","topics":[["AI","人工智能"],["Robotics","机器人"],["Computing","计算"],["Communications","通信"],["Energy","能源"]]},
- {"id":"Health","zh":"健康","topics":[["Public health","公共卫生"],["Medicine","医学"],["Exercise","运动健康"]]},
- {"id":"Education","zh":"教育","topics":[["Learning","学习"],["Higher education","高等教育"],["Schools","学校"]]},
- {"id":"Economy","zh":"经济","topics":[["Markets","市场"],["Work","就业"],["Industry","产业"]]},
- {"id":"Environment","zh":"环境","topics":[["Climate","气候"],["Oceans","海洋"],["Conservation","生态保护"]]},
- {"id":"World","zh":"全球事务","topics":[["International","国际事务"],["Public policy","公共政策"]]},
- {"id":"Culture","zh":"文化","topics":[["Arts","艺术"],["Media","媒体"],["Entertainment","娱乐"]]},
- {"id":"Community","zh":"社区","topics":[["Society","社会"],["Collaboration","协作"],["Daily life","日常生活"]]},
- {"id":"Research","zh":"科研","topics":[["Methods","研究方法"],["Papers","论文"],["Ideas","研究构想"]]},
- {"id":"General","zh":"其他","topics":[]}
+  {
+    "id": "Sports",
+    "zh": "体育",
+    "topics": [
+      [
+        "NBA",
+        "NBA"
+      ],
+      [
+        "CBA",
+        "CBA"
+      ],
+      [
+        "EuroLeague",
+        "欧洲篮球"
+      ],
+      [
+        "FIBA",
+        "国际篮球"
+      ],
+      [
+        "WNBA",
+        "WNBA"
+      ],
+      [
+        "NCAA",
+        "大学体育"
+      ],
+      [
+        "Other basketball",
+        "其他篮球"
+      ],
+      [
+        "Football",
+        "足球"
+      ],
+      [
+        "Tennis",
+        "网球"
+      ],
+      [
+        "Motorsport",
+        "赛车"
+      ],
+      [
+        "Athletics",
+        "田径"
+      ],
+      [
+        "Other sports",
+        "其他体育"
+      ],
+      [
+        "WCBA",
+        "WCBA"
+      ],
+      [
+        "CUBAL",
+        "CUBAL"
+      ],
+      [
+        "Village BA",
+        "村BA"
+      ],
+      [
+        "EuroCup",
+        "欧洲杯篮球"
+      ],
+      [
+        "ACB",
+        "西甲篮球"
+      ],
+      [
+        "NBL",
+        "NBL"
+      ],
+      [
+        "B.League",
+        "日本B联赛"
+      ],
+      [
+        "KBL",
+        "韩国篮球"
+      ],
+      [
+        "BAL",
+        "非洲篮球联赛"
+      ],
+      [
+        "3x3 Basketball",
+        "三人篮球"
+      ],
+      [
+        "Chinese Super League",
+        "中超"
+      ],
+      [
+        "China League One",
+        "中甲"
+      ],
+      [
+        "Village Super League",
+        "村超"
+      ],
+      [
+        "Jiangsu Football",
+        "苏超"
+      ],
+      [
+        "Premier League",
+        "英超"
+      ],
+      [
+        "La Liga",
+        "西甲"
+      ],
+      [
+        "Bundesliga",
+        "德甲"
+      ],
+      [
+        "Serie A",
+        "意甲"
+      ],
+      [
+        "Ligue 1",
+        "法甲"
+      ],
+      [
+        "MLS",
+        "美职联"
+      ],
+      [
+        "J.League",
+        "日本J联赛"
+      ],
+      [
+        "K League",
+        "韩国K联赛"
+      ],
+      [
+        "ISL",
+        "印度超级联赛"
+      ],
+      [
+        "A-League",
+        "澳超"
+      ],
+      [
+        "UEFA",
+        "欧洲足联"
+      ],
+      [
+        "FIFA",
+        "国际足联"
+      ],
+      [
+        "AFC",
+        "亚足联"
+      ],
+      [
+        "CAF",
+        "非洲足联"
+      ],
+      [
+        "CONMEBOL",
+        "南美足联"
+      ],
+      [
+        "World Cup",
+        "世界杯"
+      ],
+      [
+        "Women’s Football",
+        "女子足球"
+      ],
+      [
+        "Badminton",
+        "羽毛球"
+      ],
+      [
+        "BWF",
+        "世界羽联"
+      ],
+      [
+        "Table tennis",
+        "乒乓球"
+      ],
+      [
+        "WTT",
+        "世界乒联"
+      ],
+      [
+        "ATP",
+        "ATP"
+      ],
+      [
+        "WTA",
+        "WTA"
+      ],
+      [
+        "ITF",
+        "ITF"
+      ],
+      [
+        "Volleyball",
+        "排球"
+      ],
+      [
+        "Beach volleyball",
+        "沙滩排球"
+      ],
+      [
+        "Golf",
+        "高尔夫"
+      ],
+      [
+        "Baseball",
+        "棒球"
+      ],
+      [
+        "MLB",
+        "MLB"
+      ],
+      [
+        "NPB",
+        "日本职棒"
+      ],
+      [
+        "KBO",
+        "韩国职棒"
+      ],
+      [
+        "Softball",
+        "垒球"
+      ],
+      [
+        "Billiards",
+        "台球"
+      ],
+      [
+        "Snooker",
+        "斯诺克"
+      ],
+      [
+        "Rugby",
+        "橄榄球"
+      ],
+      [
+        "NFL",
+        "NFL"
+      ],
+      [
+        "Cricket",
+        "板球"
+      ],
+      [
+        "IPL",
+        "印度板球联赛"
+      ],
+      [
+        "Handball",
+        "手球"
+      ],
+      [
+        "Field hockey",
+        "曲棍球"
+      ],
+      [
+        "Ice hockey",
+        "冰球"
+      ],
+      [
+        "NHL",
+        "NHL"
+      ],
+      [
+        "Squash",
+        "壁球"
+      ],
+      [
+        "Pickleball",
+        "匹克球"
+      ],
+      [
+        "Bowling",
+        "保龄球"
+      ],
+      [
+        "Water polo",
+        "水球"
+      ],
+      [
+        "Sepak takraw",
+        "藤球"
+      ],
+      [
+        "Gateball",
+        "门球"
+      ],
+      [
+        "F1",
+        "F1"
+      ],
+      [
+        "MotoGP",
+        "MotoGP"
+      ],
+      [
+        "WRC",
+        "WRC"
+      ],
+      [
+        "Formula E",
+        "电动方程式"
+      ],
+      [
+        "Marathon",
+        "马拉松"
+      ],
+      [
+        "Triathlon",
+        "铁人三项"
+      ],
+      [
+        "Swimming",
+        "游泳"
+      ],
+      [
+        "Diving",
+        "跳水"
+      ],
+      [
+        "Rowing",
+        "赛艇"
+      ],
+      [
+        "Canoeing",
+        "皮划艇"
+      ],
+      [
+        "Sailing",
+        "帆船"
+      ],
+      [
+        "Surfing",
+        "冲浪"
+      ],
+      [
+        "Dragon boat",
+        "龙舟"
+      ],
+      [
+        "Cycling",
+        "自行车"
+      ],
+      [
+        "Skating",
+        "滑冰"
+      ],
+      [
+        "Skiing",
+        "滑雪"
+      ],
+      [
+        "Snowboarding",
+        "单板滑雪"
+      ],
+      [
+        "Curling",
+        "冰壶"
+      ],
+      [
+        "Gymnastics",
+        "体操"
+      ],
+      [
+        "Weightlifting",
+        "举重"
+      ],
+      [
+        "Fencing",
+        "击剑"
+      ],
+      [
+        "Boxing",
+        "拳击"
+      ],
+      [
+        "Judo",
+        "柔道"
+      ],
+      [
+        "Taekwondo",
+        "跆拳道"
+      ],
+      [
+        "Wrestling",
+        "摔跤"
+      ],
+      [
+        "Climbing",
+        "攀岩"
+      ],
+      [
+        "Skateboarding",
+        "滑板"
+      ],
+      [
+        "Archery",
+        "射箭"
+      ],
+      [
+        "Chess",
+        "国际象棋"
+      ],
+      [
+        "Go game",
+        "围棋"
+      ],
+      [
+        "Olympics",
+        "奥运会"
+      ],
+      [
+        "Paralympics",
+        "残奥会"
+      ],
+      [
+        "Asian Games",
+        "亚运会"
+      ],
+      [
+        "Fitness",
+        "全民健身"
+      ],
+      [
+        "Sports science",
+        "体育科学"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Basketball",
+        "zh": "篮球",
+        "topics": [
+          "NBA",
+          "CBA",
+          "EuroLeague",
+          "FIBA",
+          "WNBA",
+          "NCAA",
+          "Other basketball",
+          "WCBA",
+          "CUBAL",
+          "Village BA",
+          "EuroCup",
+          "ACB",
+          "NBL",
+          "B.League",
+          "KBL",
+          "BAL",
+          "3x3 Basketball"
+        ]
+      },
+      {
+        "id": "Football",
+        "zh": "足球",
+        "topics": [
+          "Football",
+          "Chinese Super League",
+          "China League One",
+          "Village Super League",
+          "Jiangsu Football",
+          "Premier League",
+          "La Liga",
+          "Bundesliga",
+          "Serie A",
+          "Ligue 1",
+          "MLS",
+          "J.League",
+          "K League",
+          "ISL",
+          "A-League",
+          "UEFA",
+          "FIFA",
+          "AFC",
+          "CAF",
+          "CONMEBOL",
+          "World Cup",
+          "Women’s Football"
+        ]
+      },
+      {
+        "id": "Ball sports",
+        "zh": "其他球类",
+        "topics": [
+          "Badminton",
+          "BWF",
+          "Table tennis",
+          "WTT",
+          "Tennis",
+          "ATP",
+          "WTA",
+          "ITF",
+          "Volleyball",
+          "Beach volleyball",
+          "Golf",
+          "Baseball",
+          "MLB",
+          "NPB",
+          "KBO",
+          "Softball",
+          "Billiards",
+          "Snooker",
+          "Rugby",
+          "NFL",
+          "Cricket",
+          "IPL",
+          "Handball",
+          "Field hockey",
+          "Ice hockey",
+          "NHL",
+          "Squash",
+          "Pickleball",
+          "Bowling",
+          "Water polo",
+          "Sepak takraw",
+          "Gateball"
+        ]
+      },
+      {
+        "id": "Other sports",
+        "zh": "其他运动",
+        "topics": [
+          "Motorsport",
+          "F1",
+          "MotoGP",
+          "WRC",
+          "Formula E",
+          "Athletics",
+          "Marathon",
+          "Triathlon",
+          "Swimming",
+          "Diving",
+          "Rowing",
+          "Canoeing",
+          "Sailing",
+          "Surfing",
+          "Dragon boat",
+          "Cycling",
+          "Skating",
+          "Skiing",
+          "Snowboarding",
+          "Curling",
+          "Gymnastics",
+          "Weightlifting",
+          "Fencing",
+          "Boxing",
+          "Judo",
+          "Taekwondo",
+          "Wrestling",
+          "Climbing",
+          "Skateboarding",
+          "Archery",
+          "Chess",
+          "Go game",
+          "Olympics",
+          "Paralympics",
+          "Asian Games",
+          "Fitness",
+          "Sports science",
+          "Other sports"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Science",
+    "zh": "科学",
+    "topics": [
+      [
+        "Physics",
+        "物理"
+      ],
+      [
+        "Space",
+        "航天"
+      ],
+      [
+        "Biology",
+        "生命科学"
+      ],
+      [
+        "Earth science",
+        "地球科学"
+      ],
+      [
+        "Mathematics",
+        "数学"
+      ],
+      [
+        "Chemistry",
+        "化学"
+      ],
+      [
+        "Neuroscience",
+        "神经科学"
+      ],
+      [
+        "Materials",
+        "材料科学"
+      ],
+      [
+        "Astronomy",
+        "天文学"
+      ],
+      [
+        "Ecology",
+        "生态学"
+      ],
+      [
+        "Genetics",
+        "遗传学"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Disciplines",
+        "zh": "学科",
+        "topics": [
+          "Mathematics",
+          "Physics",
+          "Chemistry",
+          "Biology",
+          "Earth science",
+          "Neuroscience",
+          "Materials",
+          "Astronomy",
+          "Ecology",
+          "Genetics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Technology",
+    "zh": "科技",
+    "topics": [
+      [
+        "AI",
+        "人工智能"
+      ],
+      [
+        "Robotics",
+        "机器人"
+      ],
+      [
+        "Computing",
+        "计算"
+      ],
+      [
+        "Communications",
+        "通信"
+      ],
+      [
+        "Energy",
+        "能源"
+      ],
+      [
+        "Semiconductors",
+        "半导体"
+      ],
+      [
+        "Quantum computing",
+        "量子计算"
+      ],
+      [
+        "6G",
+        "6G"
+      ],
+      [
+        "Networks",
+        "网络"
+      ],
+      [
+        "Cybersecurity",
+        "网络安全"
+      ],
+      [
+        "Cloud",
+        "云计算"
+      ],
+      [
+        "Consumer electronics",
+        "消费电子"
+      ],
+      [
+        "Open source",
+        "开源"
+      ],
+      [
+        "Software",
+        "软件"
+      ],
+      [
+        "Hardware",
+        "硬件"
+      ],
+      [
+        "Internet",
+        "互联网"
+      ],
+      [
+        "Smart home",
+        "智能家居"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Engineering",
+        "zh": "工程",
+        "topics": [
+          "AI",
+          "Robotics",
+          "Computing",
+          "Communications",
+          "Energy",
+          "Semiconductors",
+          "Quantum computing",
+          "6G",
+          "Networks",
+          "Cybersecurity",
+          "Cloud",
+          "Consumer electronics",
+          "Open source",
+          "Software",
+          "Hardware",
+          "Internet",
+          "Smart home"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Health",
+    "zh": "健康",
+    "topics": [
+      [
+        "Public health",
+        "公共卫生"
+      ],
+      [
+        "Medicine",
+        "医学"
+      ],
+      [
+        "Exercise",
+        "运动健康"
+      ],
+      [
+        "Nutrition",
+        "营养"
+      ],
+      [
+        "Mental health",
+        "心理健康"
+      ],
+      [
+        "Clinical research",
+        "临床研究"
+      ],
+      [
+        "Health systems",
+        "医疗体系"
+      ],
+      [
+        "Rehabilitation",
+        "康复"
+      ],
+      [
+        "Sleep",
+        "睡眠"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Wellbeing",
+        "zh": "健康",
+        "topics": [
+          "Public health",
+          "Medicine",
+          "Exercise",
+          "Nutrition",
+          "Mental health",
+          "Clinical research",
+          "Health systems",
+          "Rehabilitation",
+          "Sleep"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Education",
+    "zh": "教育",
+    "topics": [
+      [
+        "Learning",
+        "学习"
+      ],
+      [
+        "Higher education",
+        "高等教育"
+      ],
+      [
+        "Schools",
+        "学校"
+      ],
+      [
+        "Study abroad",
+        "留学"
+      ],
+      [
+        "Teaching",
+        "教学"
+      ],
+      [
+        "Vocational education",
+        "职业教育"
+      ],
+      [
+        "Scholarships",
+        "奖学金"
+      ],
+      [
+        "Education policy",
+        "教育政策"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Learning",
+        "zh": "学习",
+        "topics": [
+          "Learning",
+          "Higher education",
+          "Schools",
+          "Study abroad",
+          "Teaching",
+          "Vocational education",
+          "Scholarships",
+          "Education policy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Economy",
+    "zh": "经济",
+    "topics": [
+      [
+        "Markets",
+        "市场"
+      ],
+      [
+        "Work",
+        "就业"
+      ],
+      [
+        "Industry",
+        "产业"
+      ],
+      [
+        "Macroeconomics",
+        "宏观经济"
+      ],
+      [
+        "Stocks",
+        "股票"
+      ],
+      [
+        "Bonds",
+        "债券"
+      ],
+      [
+        "Trade",
+        "贸易"
+      ],
+      [
+        "Inflation",
+        "通胀"
+      ],
+      [
+        "Banking",
+        "银行"
+      ],
+      [
+        "Funds",
+        "基金"
+      ],
+      [
+        "Consumer economy",
+        "消费经济"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Markets",
+        "zh": "市场",
+        "topics": [
+          "Markets",
+          "Work",
+          "Industry",
+          "Macroeconomics",
+          "Stocks",
+          "Bonds",
+          "Trade",
+          "Inflation",
+          "Banking",
+          "Funds",
+          "Consumer economy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Environment",
+    "zh": "环境",
+    "topics": [
+      [
+        "Climate",
+        "气候"
+      ],
+      [
+        "Oceans",
+        "海洋"
+      ],
+      [
+        "Conservation",
+        "生态保护"
+      ],
+      [
+        "Pollution",
+        "污染"
+      ],
+      [
+        "Water",
+        "水资源"
+      ],
+      [
+        "Forests",
+        "森林"
+      ],
+      [
+        "Biodiversity",
+        "生物多样性"
+      ],
+      [
+        "Extreme weather",
+        "极端天气"
+      ],
+      [
+        "Sustainability",
+        "可持续发展"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Planet",
+        "zh": "地球",
+        "topics": [
+          "Climate",
+          "Oceans",
+          "Conservation",
+          "Pollution",
+          "Water",
+          "Forests",
+          "Biodiversity",
+          "Extreme weather",
+          "Sustainability"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "World",
+    "zh": "全球事务",
+    "topics": [
+      [
+        "International",
+        "国际事务"
+      ],
+      [
+        "Public policy",
+        "公共政策"
+      ],
+      [
+        "Diplomacy",
+        "外交"
+      ],
+      [
+        "Regional development",
+        "区域发展"
+      ],
+      [
+        "International institutions",
+        "国际组织"
+      ],
+      [
+        "Humanitarian affairs",
+        "人道事务"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "World affairs",
+        "zh": "国际事务",
+        "topics": [
+          "International",
+          "Public policy",
+          "Diplomacy",
+          "Regional development",
+          "International institutions",
+          "Humanitarian affairs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Culture",
+    "zh": "文化",
+    "topics": [
+      [
+        "Arts",
+        "艺术"
+      ],
+      [
+        "Media",
+        "媒体"
+      ],
+      [
+        "Entertainment",
+        "娱乐"
+      ],
+      [
+        "Literature",
+        "文学"
+      ],
+      [
+        "History",
+        "历史"
+      ],
+      [
+        "Archaeology",
+        "考古"
+      ],
+      [
+        "Museums",
+        "博物馆"
+      ],
+      [
+        "Heritage",
+        "文化遗产"
+      ],
+      [
+        "Languages",
+        "语言"
+      ],
+      [
+        "Philosophy",
+        "哲学"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Culture",
+        "zh": "人文",
+        "topics": [
+          "Arts",
+          "Media",
+          "Entertainment",
+          "Literature",
+          "History",
+          "Archaeology",
+          "Museums",
+          "Heritage",
+          "Languages",
+          "Philosophy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Community",
+    "zh": "社区",
+    "topics": [
+      [
+        "Society",
+        "社会"
+      ],
+      [
+        "Collaboration",
+        "协作"
+      ],
+      [
+        "Daily life",
+        "日常生活"
+      ],
+      [
+        "Population",
+        "人口"
+      ],
+      [
+        "Public services",
+        "公共服务"
+      ],
+      [
+        "Volunteering",
+        "志愿服务"
+      ],
+      [
+        "Urban life",
+        "城市生活"
+      ],
+      [
+        "Accessibility",
+        "无障碍"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Society",
+        "zh": "社会",
+        "topics": [
+          "Society",
+          "Collaboration",
+          "Daily life",
+          "Population",
+          "Public services",
+          "Volunteering",
+          "Urban life",
+          "Accessibility"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Research",
+    "zh": "科研",
+    "topics": [
+      [
+        "Methods",
+        "研究方法"
+      ],
+      [
+        "Papers",
+        "论文"
+      ],
+      [
+        "Ideas",
+        "研究构想"
+      ],
+      [
+        "Conferences",
+        "学术会议"
+      ],
+      [
+        "Journals",
+        "期刊"
+      ],
+      [
+        "Preprints",
+        "预印本"
+      ],
+      [
+        "Research policy",
+        "科研政策"
+      ],
+      [
+        "Causal inference",
+        "因果推断"
+      ],
+      [
+        "Statistics",
+        "统计学"
+      ],
+      [
+        "NLP",
+        "自然语言处理"
+      ],
+      [
+        "Experimental design",
+        "实验设计"
+      ],
+      [
+        "Research integrity",
+        "科研诚信"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Research",
+        "zh": "科研",
+        "topics": [
+          "Methods",
+          "Papers",
+          "Ideas",
+          "Conferences",
+          "Journals",
+          "Preprints",
+          "Research policy",
+          "Causal inference",
+          "Statistics",
+          "NLP",
+          "Experimental design",
+          "Research integrity"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "General",
+    "zh": "其他",
+    "topics": [
+      [
+        "Headlines",
+        "要闻"
+      ],
+      [
+        "Explainers",
+        "深度解读"
+      ],
+      [
+        "Interviews",
+        "访谈"
+      ],
+      [
+        "Features",
+        "专题"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "General",
+        "zh": "综合",
+        "topics": [
+          "Headlines",
+          "Explainers",
+          "Interviews",
+          "Features"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AI Systems",
+    "zh": "人工智能",
+    "topics": [
+      [
+        "LLM",
+        "大语言模型"
+      ],
+      [
+        "Multimodal AI",
+        "多模态"
+      ],
+      [
+        "AI Agents",
+        "智能体"
+      ],
+      [
+        "Embodied AI",
+        "具身智能"
+      ],
+      [
+        "Multi-agent systems",
+        "多智能体"
+      ],
+      [
+        "Reinforcement learning",
+        "强化学习"
+      ],
+      [
+        "AI safety",
+        "AI安全"
+      ],
+      [
+        "AI governance",
+        "AI治理"
+      ],
+      [
+        "Human-AI interaction",
+        "人机交互"
+      ],
+      [
+        "Generative AI",
+        "生成式AI"
+      ],
+      [
+        "World models",
+        "世界模型"
+      ],
+      [
+        "AI applications",
+        "AI应用"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Intelligence",
+        "zh": "智能系统",
+        "topics": [
+          "LLM",
+          "Multimodal AI",
+          "AI Agents",
+          "Embodied AI",
+          "Multi-agent systems",
+          "Reinforcement learning",
+          "AI safety",
+          "AI governance",
+          "Human-AI interaction",
+          "Generative AI",
+          "World models",
+          "AI applications"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Entertainment News",
+    "zh": "娱乐",
+    "topics": [
+      [
+        "Celebrity",
+        "明星"
+      ],
+      [
+        "Variety shows",
+        "综艺"
+      ],
+      [
+        "Entertainment industry",
+        "娱乐产业"
+      ],
+      [
+        "Awards",
+        "颁奖典礼"
+      ],
+      [
+        "Pop culture",
+        "流行文化"
+      ],
+      [
+        "Animation",
+        "动漫"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Entertainment",
+        "zh": "娱乐",
+        "topics": [
+          "Celebrity",
+          "Variety shows",
+          "Entertainment industry",
+          "Awards",
+          "Pop culture",
+          "Animation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Music",
+    "zh": "音乐",
+    "topics": [
+      [
+        "Pop music",
+        "流行音乐"
+      ],
+      [
+        "Classical music",
+        "古典音乐"
+      ],
+      [
+        "Independent music",
+        "独立音乐"
+      ],
+      [
+        "Concerts",
+        "演出"
+      ],
+      [
+        "Music industry",
+        "音乐产业"
+      ],
+      [
+        "Jazz",
+        "爵士"
+      ],
+      [
+        "Electronic music",
+        "电子音乐"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Music",
+        "zh": "音乐",
+        "topics": [
+          "Pop music",
+          "Classical music",
+          "Independent music",
+          "Concerts",
+          "Music industry",
+          "Jazz",
+          "Electronic music"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Film TV",
+    "zh": "影视",
+    "topics": [
+      [
+        "Cinema",
+        "电影"
+      ],
+      [
+        "Television",
+        "电视剧"
+      ],
+      [
+        "Documentary",
+        "纪录片"
+      ],
+      [
+        "Streaming",
+        "流媒体"
+      ],
+      [
+        "Film festivals",
+        "电影节"
+      ],
+      [
+        "Box office",
+        "票房"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Film & TV",
+        "zh": "影视",
+        "topics": [
+          "Cinema",
+          "Television",
+          "Documentary",
+          "Streaming",
+          "Film festivals",
+          "Box office"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Gaming",
+    "zh": "游戏电竞",
+    "topics": [
+      [
+        "PC games",
+        "PC游戏"
+      ],
+      [
+        "Console games",
+        "主机游戏"
+      ],
+      [
+        "Mobile games",
+        "手游"
+      ],
+      [
+        "Indie games",
+        "独立游戏"
+      ],
+      [
+        "Esports",
+        "电竞"
+      ],
+      [
+        "League of Legends",
+        "英雄联盟"
+      ],
+      [
+        "Dota 2",
+        "Dota 2"
+      ],
+      [
+        "CS2",
+        "CS2"
+      ],
+      [
+        "Honor of Kings",
+        "王者荣耀"
+      ],
+      [
+        "Valorant",
+        "无畏契约"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Gaming",
+        "zh": "游戏",
+        "topics": [
+          "PC games",
+          "Console games",
+          "Mobile games",
+          "Indie games",
+          "Esports",
+          "League of Legends",
+          "Dota 2",
+          "CS2",
+          "Honor of Kings",
+          "Valorant"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Space Aviation",
+    "zh": "航空航天",
+    "topics": [
+      [
+        "Satellites",
+        "卫星"
+      ],
+      [
+        "Space missions",
+        "太空任务"
+      ],
+      [
+        "Launch systems",
+        "发射系统"
+      ],
+      [
+        "Aviation",
+        "航空"
+      ],
+      [
+        "Airlines",
+        "航空公司"
+      ],
+      [
+        "Space exploration",
+        "太空探索"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Space",
+        "zh": "航天航空",
+        "topics": [
+          "Satellites",
+          "Space missions",
+          "Launch systems",
+          "Aviation",
+          "Airlines",
+          "Space exploration"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Business",
+    "zh": "商业产业",
+    "topics": [
+      [
+        "Startups",
+        "创业"
+      ],
+      [
+        "Companies",
+        "企业"
+      ],
+      [
+        "Manufacturing",
+        "制造"
+      ],
+      [
+        "Supply chains",
+        "供应链"
+      ],
+      [
+        "Management",
+        "管理"
+      ],
+      [
+        "Entrepreneurship",
+        "企业家"
+      ],
+      [
+        "Digital economy",
+        "数字经济"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Business",
+        "zh": "商业",
+        "topics": [
+          "Startups",
+          "Companies",
+          "Manufacturing",
+          "Supply chains",
+          "Management",
+          "Entrepreneurship",
+          "Digital economy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Art Design",
+    "zh": "艺术设计",
+    "topics": [
+      [
+        "Architecture",
+        "建筑"
+      ],
+      [
+        "Painting",
+        "绘画"
+      ],
+      [
+        "Photography",
+        "摄影"
+      ],
+      [
+        "Industrial design",
+        "工业设计"
+      ],
+      [
+        "Graphic design",
+        "平面设计"
+      ],
+      [
+        "Exhibitions",
+        "展览"
+      ],
+      [
+        "Digital art",
+        "数字艺术"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Design",
+        "zh": "设计",
+        "topics": [
+          "Architecture",
+          "Painting",
+          "Photography",
+          "Industrial design",
+          "Graphic design",
+          "Exhibitions",
+          "Digital art"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Mobility",
+    "zh": "汽车交通",
+    "topics": [
+      [
+        "Electric vehicles",
+        "电动汽车"
+      ],
+      [
+        "Autonomous driving",
+        "自动驾驶"
+      ],
+      [
+        "Public transport",
+        "公共交通"
+      ],
+      [
+        "Railways",
+        "铁路"
+      ],
+      [
+        "Automotive industry",
+        "汽车产业"
+      ],
+      [
+        "Urban mobility",
+        "城市出行"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Transport",
+        "zh": "交通",
+        "topics": [
+          "Electric vehicles",
+          "Autonomous driving",
+          "Public transport",
+          "Railways",
+          "Automotive industry",
+          "Urban mobility"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Travel",
+    "zh": "旅游地理",
+    "topics": [
+      [
+        "Destinations",
+        "目的地"
+      ],
+      [
+        "Geography",
+        "地理"
+      ],
+      [
+        "National parks",
+        "国家公园"
+      ],
+      [
+        "Cities",
+        "城市"
+      ],
+      [
+        "Adventure travel",
+        "探险旅行"
+      ],
+      [
+        "Travel industry",
+        "旅游产业"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Travel",
+        "zh": "旅行",
+        "topics": [
+          "Destinations",
+          "Geography",
+          "National parks",
+          "Cities",
+          "Adventure travel",
+          "Travel industry"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Fashion",
+    "zh": "时尚消费",
+    "topics": [
+      [
+        "Clothing",
+        "服装"
+      ],
+      [
+        "Beauty",
+        "美妆"
+      ],
+      [
+        "Brands",
+        "品牌"
+      ],
+      [
+        "Consumer trends",
+        "消费趋势"
+      ],
+      [
+        "Textiles",
+        "纺织"
+      ],
+      [
+        "Accessories",
+        "配饰"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Fashion",
+        "zh": "时尚",
+        "topics": [
+          "Clothing",
+          "Beauty",
+          "Brands",
+          "Consumer trends",
+          "Textiles",
+          "Accessories"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Lifestyle",
+    "zh": "生活美食",
+    "topics": [
+      [
+        "Food",
+        "美食"
+      ],
+      [
+        "Cooking",
+        "烹饪"
+      ],
+      [
+        "Home",
+        "家居"
+      ],
+      [
+        "Pets",
+        "宠物"
+      ],
+      [
+        "Hobbies",
+        "兴趣"
+      ],
+      [
+        "Consumer products",
+        "消费品"
+      ],
+      [
+        "Outdoor life",
+        "户外"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Life",
+        "zh": "生活",
+        "topics": [
+          "Food",
+          "Cooking",
+          "Home",
+          "Pets",
+          "Hobbies",
+          "Consumer products",
+          "Outdoor life"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Agriculture Energy",
+    "zh": "农业能源",
+    "topics": [
+      [
+        "Agriculture",
+        "农业"
+      ],
+      [
+        "Food security",
+        "粮食安全"
+      ],
+      [
+        "Renewables",
+        "可再生能源"
+      ],
+      [
+        "Electricity",
+        "电力"
+      ],
+      [
+        "Energy transition",
+        "能源转型"
+      ],
+      [
+        "Farming",
+        "种植养殖"
+      ],
+      [
+        "Storage",
+        "储能"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "Resources",
+        "zh": "资源",
+        "topics": [
+          "Agriculture",
+          "Food security",
+          "Renewables",
+          "Electricity",
+          "Energy transition",
+          "Farming",
+          "Storage"
+        ]
+      }
+    ]
+  }
 ]

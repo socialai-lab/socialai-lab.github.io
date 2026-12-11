@@ -1,0 +1,5770 @@
+[
+  {
+    "source": "UN Geneva press releases",
+    "region": "INT",
+    "league": "International",
+    "feed": "https://www.ungeneva.org/news-media/press-releases-list/rss.xml",
+    "rights": "https://www.ungeneva.org/en/news-media/rss — explicitly permits displaying feed news; metadata only.",
+    "home": "https://www.ungeneva.org/en/news-media/rss",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "SAnews — South Africa",
+    "region": "AF",
+    "league": "Society",
+    "feed": "https://www.sanews.gov.za/south-africa-news-stories.xml",
+    "rights": "https://www.sanews.gov.za/content/user-policy — credit SAnews; metadata, human review.",
+    "home": "https://www.sanews.gov.za/content/site-map",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "SAnews — Features",
+    "region": "AF",
+    "league": "Features",
+    "feed": "https://www.sanews.gov.za/features.xml",
+    "rights": "https://www.sanews.gov.za/content/user-policy — credit SAnews; metadata, human review.",
+    "home": "https://www.sanews.gov.za/content/site-map",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "PIB India — Press Releases",
+    "region": "SA",
+    "league": "General",
+    "feed": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
+    "rights": "https://www.pib.gov.in/ContentPage.aspx?lang=6&menuid=102&reg=17 — free reproduction of own material; third-party exceptions; metadata review.",
+    "home": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Japan Digital Agency",
+    "region": "JP",
+    "league": "Technology",
+    "feed": "https://www.digital.go.jp/rss/news.xml",
+    "rights": "https://www.digital.go.jp/en/copyright-policy — PDL1.0 except exclusions; source attribution, metadata review.",
+    "home": "https://www.digital.go.jp/rss",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "NASA JPL",
+    "region": "NA",
+    "league": "Space",
+    "feed": "https://www.jpl.nasa.gov/feeds/news/",
+    "rights": "https://www.nasa.gov/nasa-brand-center/images-and-media/ — NASA material subject to guidelines and third-party exclusions; metadata only.",
+    "home": "https://www.jpl.nasa.gov/rss/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "NASA CNEOS",
+    "region": "NA",
+    "league": "Space",
+    "feed": "https://cneos.jpl.nasa.gov/feed/news.xml",
+    "rights": "https://www.nasa.gov/nasa-brand-center/images-and-media/ — metadata only; NASA guidelines and third-party exclusions.",
+    "home": "https://cneos.jpl.nasa.gov/feed/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Agência Brasil — latest",
+    "region": "LA",
+    "league": "General",
+    "feed": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+    "rights": "https://agenciabrasil.ebc.com.br/sobre — journalistic reuse of own content with attribution; check partner exceptions and applicability to this platform.",
+    "home": "https://agenciabrasil.ebc.com.br/feed/",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "中国新闻网 — 滚动新闻",
+    "region": "CN",
+    "league": "General",
+    "feed": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+    "rights": "",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "中国新闻网 — 重要新闻",
+    "region": "CN",
+    "league": "Headlines",
+    "feed": "https://www.chinanews.com.cn/rss/importnews.xml",
+    "rights": "",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Korea.net English",
+    "region": "KR",
+    "league": "Culture",
+    "feed": "https://www.korea.net/koreanet/rss/news/2",
+    "rights": "",
+    "home": "https://www.korea.net/Others/Subscribe-to-Koreanet/RSS-Service",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Korea.net 中文",
+    "region": "KR",
+    "league": "Culture",
+    "feed": "https://chinese.korea.net/koreanet/rss/news/2",
+    "rights": "",
+    "home": "https://chinese.korea.net/Others/Subscribe-to-Koreanet/RSS-Service",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "JAXA English",
+    "region": "JP",
+    "league": "Space",
+    "feed": "https://global.jaxa.jp/rss/press.rdf",
+    "rights": "",
+    "home": "https://global.jaxa.jp/media.html",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Japan Cabinet Office",
+    "region": "JP",
+    "league": "General",
+    "feed": "https://www.cao.go.jp/rss/news.rdf",
+    "rights": "",
+    "home": "https://www.cao.go.jp/rss/index.html",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "The Conversation Australia",
+    "region": "AU",
+    "league": "Research",
+    "feed": "https://theconversation.com/au/articles.atom",
+    "rights": "https://theconversation.com/au/republishing-guidelines — confirm applicable terms and per-article exceptions.",
+    "home": "https://theconversation.com/au/feeds",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "The Conversation AU — Health",
+    "region": "AU",
+    "league": "Health",
+    "feed": "https://theconversation.com/au/health/articles.atom",
+    "rights": "https://theconversation.com/au/republishing-guidelines — confirm terms.",
+    "home": "https://theconversation.com/au/feeds",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "The Conversation AU — Environment",
+    "region": "AU",
+    "league": "Environment",
+    "feed": "https://theconversation.com/au/environment/articles.atom",
+    "rights": "https://theconversation.com/au/republishing-guidelines — confirm terms.",
+    "home": "https://theconversation.com/au/feeds",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "The Conversation Europe",
+    "region": "EU",
+    "league": "Research",
+    "feed": "https://theconversation.com/europe/home-page.atom",
+    "rights": "",
+    "home": "https://theconversation.com/europe",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Global Voices",
+    "region": "INT",
+    "league": "Society",
+    "feed": "https://globalvoices.org/feed/",
+    "rights": "https://wiki.creativecommons.org/Case_Studies/Global_Voices_Online — confirm current item-level licensing.",
+    "home": "https://globalvoices.org/",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "ESPN NBA",
+    "region": "NA",
+    "league": "NBA",
+    "feed": "https://www.espn.com/espn/rss/nba/news",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Google News discovery (not official CBA)",
+    "region": "CN",
+    "league": "CBA",
+    "feed": "https://news.google.com/rss/search?q=CBA%20basketball&hl=en-US&gl=US&ceid=US:en",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "TalkBasket",
+    "region": "EU",
+    "league": "EuroLeague",
+    "feed": "https://www.talkbasket.net/euroleague/feed",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "TalkBasket",
+    "region": "EU",
+    "league": "FIBA",
+    "feed": "https://www.talkbasket.net/fiba/feed",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "ESPN WNBA",
+    "region": "NA",
+    "league": "WNBA",
+    "feed": "https://www.espn.com/espn/rss/wnba/news",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "ESPN NCAA",
+    "region": "NA",
+    "league": "NCAA",
+    "feed": "https://www.espn.com/espn/rss/ncb/news",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "arXiv cs.AI — research announcements",
+    "region": "NA",
+    "league": "AI",
+    "feed": "https://rss.arxiv.org/rss/cs.AI",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "arXiv cs.CL — research announcements",
+    "region": "NA",
+    "league": "Papers",
+    "feed": "https://rss.arxiv.org/rss/cs.CL",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "BBC World",
+    "region": "EU",
+    "league": "International",
+    "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "The Guardian World",
+    "region": "EU",
+    "league": "International",
+    "feed": "https://www.theguardian.com/world/rss",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Ars Technica",
+    "region": "NA",
+    "league": "Technology",
+    "feed": "https://feeds.arstechnica.com/arstechnica/index",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Variety",
+    "region": "NA",
+    "league": "Entertainment",
+    "feed": "https://variety.com/feed/",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Billboard",
+    "region": "NA",
+    "league": "Music",
+    "feed": "https://www.billboard.com/feed/",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "The Hollywood Reporter",
+    "region": "NA",
+    "league": "Entertainment",
+    "feed": "https://www.hollywoodreporter.com/feed/",
+    "rights": "",
+    "home": "",
+    "enabled": false,
+    "status": "candidate"
+  },
+  {
+    "source": "Mongabay — China",
+    "region": "CN",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=china",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — North America",
+    "region": "NA",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=north-america",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — Europe",
+    "region": "EU",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=europe",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — Japan",
+    "region": "JP",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=japan",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — India",
+    "region": "SA",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=india",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — Indonesia",
+    "region": "SEA",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=indonesia",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — Africa",
+    "region": "AF",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=africa",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — Middle East",
+    "region": "ME",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=middle-east",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — Latin America",
+    "region": "LA",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=latin-america",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — Australia",
+    "region": "AU",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=australia",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "Mongabay — Oceania",
+    "region": "OC",
+    "league": "Environment",
+    "feed": "https://news.mongabay.com/feed/?post_type=post&feedtype=bulletpoints&location=oceania",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
+    "home": "https://news.mongabay.com/locations/",
+    "enabled": true,
+    "status": "configured"
+  },
+  {
+    "source": "新华网",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "央视新闻",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "人民网",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国新闻网",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国日报",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "光明网",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "央广网",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "澎湃新闻",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "界面新闻",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国青年报",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "南方周末",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "新京报",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "工人日报",
+    "region": "CN",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "腾讯体育",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "新浪体育",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "咪咕体育",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "虎扑",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "体坛周报",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "央视体育",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CBA",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "WCBA",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CUBAL",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "村BA",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国篮球协会",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "超三联赛",
+    "region": "CN",
+    "league": "NBA",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国足协",
+    "region": "CN",
+    "league": "Football",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中超",
+    "region": "CN",
+    "league": "Football",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "懂球帝",
+    "region": "CN",
+    "league": "Football",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "村超",
+    "region": "CN",
+    "league": "Football",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "苏超",
+    "region": "CN",
+    "league": "Football",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "足球报",
+    "region": "CN",
+    "league": "Football",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "直播吧",
+    "region": "CN",
+    "league": "Football",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "国家体育总局",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国奥委会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国羽毛球协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国乒乓球协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国网球协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国排球协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国棒球协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国冰球协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国高尔夫球协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国田径协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国游泳协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国自行车运动协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国围棋协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国武术协会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国残奥委会",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中羽在线",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "爱羽客",
+    "region": "CN",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IT之家",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "36氪",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "爱范儿",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "少数派",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "雷科技",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "钛媒体",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "极客公园",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "雷锋网",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "C114通信网",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "电子工程专辑",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "虎嗅",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "开源中国",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "InfoQ 中文",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "电子发烧友",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国电子报",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "通信世界",
+    "region": "CN",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "机器之心",
+    "region": "CN",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "量子位",
+    "region": "CN",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "新智元",
+    "region": "CN",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "智东西",
+    "region": "CN",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AI科技评论",
+    "region": "CN",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "智源研究院",
+    "region": "CN",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "OpenI启智社区",
+    "region": "CN",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国人工智能学会",
+    "region": "CN",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科学报",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "科学网",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "科技日报",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "科普中国",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "果壳",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科学院",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "国家自然科学基金委员会",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国工程院",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科协",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科技馆",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国国家天文台",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科学院物理研究所",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科学院海洋研究所",
+    "region": "CN",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "清华大学新闻",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "北京大学新闻",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "浙江大学新闻",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "上海交通大学新闻",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "复旦大学新闻",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科学技术大学新闻",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "南京大学新闻",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科学基金",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国高校科技",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国科学院大学",
+    "region": "CN",
+    "league": "Research",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "国家航天局",
+    "region": "CN",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国载人航天",
+    "region": "CN",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国航天科技集团",
+    "region": "CN",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "航空知识",
+    "region": "CN",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国民航网",
+    "region": "CN",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "健康中国",
+    "region": "CN",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "国家卫健委",
+    "region": "CN",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "健康报",
+    "region": "CN",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "丁香园",
+    "region": "CN",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "医学界",
+    "region": "CN",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国疾控中心",
+    "region": "CN",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国医学科学院",
+    "region": "CN",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "教育部",
+    "region": "CN",
+    "league": "Education",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国教育报",
+    "region": "CN",
+    "league": "Education",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国教育在线",
+    "region": "CN",
+    "league": "Education",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "多知网",
+    "region": "CN",
+    "league": "Education",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国教育新闻网",
+    "region": "CN",
+    "league": "Education",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "第一财经",
+    "region": "CN",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "财新",
+    "region": "CN",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "证券时报",
+    "region": "CN",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国证券报",
+    "region": "CN",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "上海证券报",
+    "region": "CN",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "经济观察报",
+    "region": "CN",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "21世纪经济报道",
+    "region": "CN",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "财联社",
+    "region": "CN",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "创业邦",
+    "region": "CN",
+    "league": "Business",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "亿欧",
+    "region": "CN",
+    "league": "Business",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国企业家",
+    "region": "CN",
+    "league": "Business",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国经营报",
+    "region": "CN",
+    "league": "Business",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "新浪娱乐",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "腾讯娱乐",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "搜狐娱乐",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "网易娱乐",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "1905电影网",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "芒果TV",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "爱奇艺",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "猫眼专业版",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "豆瓣电影",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "时光网",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "影视产业观察",
+    "region": "CN",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "QQ音乐",
+    "region": "CN",
+    "league": "Music",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "网易云音乐",
+    "region": "CN",
+    "league": "Music",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "酷狗音乐",
+    "region": "CN",
+    "league": "Music",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "音乐财经",
+    "region": "CN",
+    "league": "Music",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国音乐网",
+    "region": "CN",
+    "league": "Music",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "游民星空",
+    "region": "CN",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "3DM",
+    "region": "CN",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "游戏葡萄",
+    "region": "CN",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "游戏陀螺",
+    "region": "CN",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "触乐",
+    "region": "CN",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "TapTap",
+    "region": "CN",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "机核",
+    "region": "CN",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国文化报",
+    "region": "CN",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "文汇报",
+    "region": "CN",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中华读书报",
+    "region": "CN",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "国家文物局",
+    "region": "CN",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "故宫博物院",
+    "region": "CN",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "国家博物馆",
+    "region": "CN",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "雅昌艺术网",
+    "region": "CN",
+    "league": "Art Design",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "设计癖",
+    "region": "CN",
+    "league": "Art Design",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "建筑学报",
+    "region": "CN",
+    "league": "Art Design",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "视觉同盟",
+    "region": "CN",
+    "league": "Art Design",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "自然资源部",
+    "region": "CN",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "生态环境部",
+    "region": "CN",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国海洋报",
+    "region": "CN",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国气象局",
+    "region": "CN",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "汽车之家",
+    "region": "CN",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "懂车帝",
+    "region": "CN",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "易车网",
+    "region": "CN",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "盖世汽车",
+    "region": "CN",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国汽车报",
+    "region": "CN",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "交通运输部",
+    "region": "CN",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国旅游报",
+    "region": "CN",
+    "league": "Travel",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "文旅中国",
+    "region": "CN",
+    "league": "Travel",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "携程旅行资讯",
+    "region": "CN",
+    "league": "Travel",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "时尚芭莎",
+    "region": "CN",
+    "league": "Fashion",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "VOGUE服饰与美容",
+    "region": "CN",
+    "league": "Fashion",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ELLE中文",
+    "region": "CN",
+    "league": "Fashion",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "时尚先生",
+    "region": "CN",
+    "league": "Fashion",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "知消",
+    "region": "CN",
+    "league": "Fashion",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "下厨房",
+    "region": "CN",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "好好住",
+    "region": "CN",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "三联生活周刊",
+    "region": "CN",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "什么值得买",
+    "region": "CN",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "农民日报",
+    "region": "CN",
+    "league": "Agriculture Energy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国农业新闻网",
+    "region": "CN",
+    "league": "Agriculture Energy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中国能源报",
+    "region": "CN",
+    "league": "Agriculture Energy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "国家能源局",
+    "region": "CN",
+    "league": "Agriculture Energy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "北极星电力网",
+    "region": "CN",
+    "league": "Agriculture Energy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AP",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Reuters US",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The New York Times",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CNN",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NPR",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ProPublica",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Washington Post",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Los Angeles Times",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CBC",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Globe and Mail",
+    "region": "NA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ESPN",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NBA",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NHL",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "MLB",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NFL",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "WNBA",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NCAA",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CBS Sports",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NBC Sports",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Athletic",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Sportsnet",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "PGA Tour",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "USGA",
+    "region": "NA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "TechCrunch",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Verge",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Wired",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Engadget",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IEEE Spectrum",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CNET",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Tom’s Hardware",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "MIT Technology Review",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "VentureBeat",
+    "region": "NA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "OpenAI",
+    "region": "NA",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Anthropic",
+    "region": "NA",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Meta AI",
+    "region": "NA",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Hugging Face Blog",
+    "region": "NA",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Google Research",
+    "region": "NA",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Microsoft Research",
+    "region": "NA",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Allen Institute for AI",
+    "region": "NA",
+    "league": "AI",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Science",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Scientific American",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Quanta Magazine",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ScienceDaily",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Phys.org",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NSF",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NIH",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "MIT News",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Stanford Report",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Caltech News",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Harvard Gazette",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AAAS",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "EurekAlert",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "arXiv",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "bioRxiv",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "medRxiv",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "OpenReview",
+    "region": "NA",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NASA",
+    "region": "NA",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "SpaceNews",
+    "region": "NA",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Space.com",
+    "region": "NA",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NASASpaceflight",
+    "region": "NA",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Aviation Week",
+    "region": "NA",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Canadian Space Agency",
+    "region": "NA",
+    "league": "Space",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NOAA",
+    "region": "NA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Inside Climate News",
+    "region": "NA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "USGS",
+    "region": "NA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Mongabay",
+    "region": "NA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CDC",
+    "region": "NA",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "STAT",
+    "region": "NA",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "JAMA Network",
+    "region": "NA",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Medical Xpress",
+    "region": "NA",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Deadline",
+    "region": "NA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Entertainment Weekly",
+    "region": "NA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "People",
+    "region": "NA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IndieWire",
+    "region": "NA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "TheWrap",
+    "region": "NA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IMDb",
+    "region": "NA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Rotten Tomatoes",
+    "region": "NA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Rolling Stone",
+    "region": "NA",
+    "league": "Music",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Pitchfork",
+    "region": "NA",
+    "league": "Music",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IGN",
+    "region": "NA",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "GameSpot",
+    "region": "NA",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "PC Gamer",
+    "region": "NA",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "GamesRadar+",
+    "region": "NA",
+    "league": "Gaming",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Bloomberg",
+    "region": "NA",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CNBC",
+    "region": "NA",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Wall Street Journal",
+    "region": "NA",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "MarketWatch",
+    "region": "NA",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Forbes",
+    "region": "NA",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Fortune",
+    "region": "NA",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Harvard Business Review",
+    "region": "NA",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Serious Eats",
+    "region": "NA",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Food & Wine",
+    "region": "NA",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Bon Appétit",
+    "region": "NA",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Eater",
+    "region": "NA",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Apartment Therapy",
+    "region": "NA",
+    "league": "Lifestyle",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "MotorTrend",
+    "region": "NA",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Car and Driver",
+    "region": "NA",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "InsideEVs",
+    "region": "NA",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Electrek",
+    "region": "NA",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Automotive News",
+    "region": "NA",
+    "league": "Mobility",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "BBC",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Guardian",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "DW",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "France 24",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Le Monde",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "El País",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ANSA",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Euronews",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Der Spiegel",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Irish Times",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Swissinfo",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Politico Europe",
+    "region": "EU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Sky Sports",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "BBC Sport",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Eurosport",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "EuroLeague",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UEFA",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "L’Équipe",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Marca",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AS",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Sport Bild",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "F1",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "MotoGP",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "World Athletics",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UCI",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "FIS",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "FIG",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "World Rugby",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "World Snooker Tour",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ITTF",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "BWF",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "FIVB",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ATP",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "WTA",
+    "region": "EU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Sifted",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Register",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "European Space Agency",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CERN",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "European Commission",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Eurostat",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UK Research and Innovation",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Max Planck Society",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ETH Zurich",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Oxford Research",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Imperial College News",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "EPFL",
+    "region": "EU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Nature",
+    "region": "EU",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "New Scientist",
+    "region": "EU",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Royal Society",
+    "region": "EU",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "European Research Council",
+    "region": "EU",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "EMBL",
+    "region": "EU",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "European Geosciences Union",
+    "region": "EU",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Lancet",
+    "region": "EU",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "BMJ",
+    "region": "EU",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "European Medicines Agency",
+    "region": "EU",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ECDC",
+    "region": "EU",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Financial Times",
+    "region": "EU",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Economist",
+    "region": "EU",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "European Central Bank",
+    "region": "EU",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "OECD",
+    "region": "EU",
+    "league": "Economy",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Carbon Brief",
+    "region": "EU",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "European Environment Agency",
+    "region": "EU",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Copernicus",
+    "region": "EU",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IPCC",
+    "region": "EU",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Art Newspaper",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Aeon",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "History Today",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Gramophone",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NME",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Dezeen",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ArchDaily",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Designboom",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Creative Review",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Artnet",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Screen Daily",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Empire",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Sight and Sound",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Eurogamer",
+    "region": "EU",
+    "league": "Culture",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NHK",
+    "region": "JP",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "共同社",
+    "region": "JP",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "朝日新闻",
+    "region": "JP",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "读卖新闻",
+    "region": "JP",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "每日新闻",
+    "region": "JP",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Nikkei",
+    "region": "JP",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Japan Times",
+    "region": "JP",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "JapanGov",
+    "region": "JP",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ITmedia",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Impress Watch",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ASCII",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "日经科技",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Digital Agency Japan",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "RIKEN",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "University of Tokyo",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Kyoto University",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AIST",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "JAXA",
+    "region": "JP",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "B.League",
+    "region": "JP",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "J.League",
+    "region": "JP",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NPB",
+    "region": "JP",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Japan Olympic Committee",
+    "region": "JP",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Japan Football Association",
+    "region": "JP",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Oricon",
+    "region": "JP",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Famitsu",
+    "region": "JP",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Anime News Network",
+    "region": "JP",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Tokyo Otaku Mode",
+    "region": "JP",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Yonhap",
+    "region": "KR",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Korea Herald",
+    "region": "KR",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Korea Times",
+    "region": "KR",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Korea.net",
+    "region": "KR",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "中央日报",
+    "region": "KR",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "韩民族日报",
+    "region": "KR",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ETNews",
+    "region": "KR",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ZDNet Korea",
+    "region": "KR",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "KAIST",
+    "region": "KR",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "POSTECH",
+    "region": "KR",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Seoul National University",
+    "region": "KR",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "KIST",
+    "region": "KR",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "KBO",
+    "region": "KR",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "K League",
+    "region": "KR",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "KBL",
+    "region": "KR",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Korean Olympic Committee",
+    "region": "KR",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Soompi",
+    "region": "KR",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Korea JoongAng Daily",
+    "region": "KR",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Koreaboo",
+    "region": "KR",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Melon",
+    "region": "KR",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Hindu",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Indian Express",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NDTV",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Times of India",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Dawn",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Daily Star",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Press Information Bureau",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Prasar Bharati",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Scroll.in",
+    "region": "SA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ESPNcricinfo",
+    "region": "SA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Sportstar",
+    "region": "SA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ICC",
+    "region": "SA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IPL",
+    "region": "SA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "All India Football Federation",
+    "region": "SA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Indian Super League",
+    "region": "SA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "YourStory",
+    "region": "SA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Inc42",
+    "region": "SA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Medianama",
+    "region": "SA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IIT Bombay",
+    "region": "SA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IISc",
+    "region": "SA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ISRO",
+    "region": "SA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CSIR India",
+    "region": "SA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Film Companion",
+    "region": "SA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Filmfare",
+    "region": "SA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Bollywood Hungama",
+    "region": "SA",
+    "league": "Entertainment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CNA",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Bangkok Post",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "VnExpress",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Rappler",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Kompas",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Jakarta Post",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Straits Times",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Star",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Tuoi Tre",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ANTARA",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Bernama",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Vietnam News Agency",
+    "region": "SEA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Tech in Asia",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "e27",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "DealStreetAsia",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Digital News Asia",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NUS",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NTU",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "A*STAR",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Universitas Indonesia",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "BRIN",
+    "region": "SEA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ASEAN Football",
+    "region": "SEA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Badminton Association of Malaysia",
+    "region": "SEA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Singapore National Olympic Council",
+    "region": "SEA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Thai League",
+    "region": "SEA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Mongabay Indonesia",
+    "region": "SEA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Mekong Eye",
+    "region": "SEA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ASEAN Centre for Biodiversity",
+    "region": "SEA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Africanews",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AllAfrica",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "News24",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Daily Nation",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Mail & Guardian",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Premium Times",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Africa Report",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "SAnews",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Conversation Africa",
+    "region": "AF",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "TechCabal",
+    "region": "AF",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Disrupt Africa",
+    "region": "AF",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Techpoint Africa",
+    "region": "AF",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "University of Cape Town",
+    "region": "AF",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Wits University",
+    "region": "AF",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "African Academy of Sciences",
+    "region": "AF",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CAF",
+    "region": "AF",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Basketball Africa League",
+    "region": "AF",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "SuperSport",
+    "region": "AF",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "African Athletics",
+    "region": "AF",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Mongabay Africa",
+    "region": "AF",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Climate Home News",
+    "region": "AF",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Africa Geographic",
+    "region": "AF",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Al Jazeera",
+    "region": "ME",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Arab News",
+    "region": "ME",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The National",
+    "region": "ME",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Middle East Eye",
+    "region": "ME",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Jordan Times",
+    "region": "ME",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Anadolu Agency",
+    "region": "ME",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Asharq Al-Awsat",
+    "region": "ME",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Haaretz",
+    "region": "ME",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Wamda",
+    "region": "ME",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Zawya",
+    "region": "ME",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "KAUST",
+    "region": "ME",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Qatar Foundation",
+    "region": "ME",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "MBZUAI",
+    "region": "ME",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Weizmann Institute",
+    "region": "ME",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AFC",
+    "region": "ME",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Qatar Stars League",
+    "region": "ME",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Saudi Pro League",
+    "region": "ME",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Asian Basketball League",
+    "region": "ME",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Agência Brasil",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Agência Pública",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "El Universal",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "La Nación",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "El Tiempo",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "El País América",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Agencia EFE",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Animal Político",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Chequeado",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "La Diaria",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "La Silla Vacía",
+    "region": "LA",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "LatamList",
+    "region": "LA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Rest of World",
+    "region": "LA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CONICET",
+    "region": "LA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Fiocruz",
+    "region": "LA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Universidade de São Paulo",
+    "region": "LA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UNAM",
+    "region": "LA",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ge.globo",
+    "region": "LA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "TyC Sports",
+    "region": "LA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CONMEBOL",
+    "region": "LA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ESPN Brasil",
+    "region": "LA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CBF",
+    "region": "LA",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Mongabay Latam",
+    "region": "LA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Mongabay Brasil",
+    "region": "LA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Amazon Conservation",
+    "region": "LA",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ABC Australia",
+    "region": "AU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "SBS",
+    "region": "AU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Sydney Morning Herald",
+    "region": "AU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Australian Associated Press",
+    "region": "AU",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "CSIRO",
+    "region": "AU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "InnovationAus",
+    "region": "AU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AusBiotech",
+    "region": "AU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Australian National University",
+    "region": "AU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "University of Melbourne",
+    "region": "AU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UNSW",
+    "region": "AU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "University of Queensland",
+    "region": "AU",
+    "league": "Technology",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NBL",
+    "region": "AU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "AFL",
+    "region": "AU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Cricket Australia",
+    "region": "AU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Football Australia",
+    "region": "AU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Australian Olympic Committee",
+    "region": "AU",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "RNZ",
+    "region": "OC",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Stuff",
+    "region": "OC",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "New Zealand Herald",
+    "region": "OC",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Conversation New Zealand",
+    "region": "OC",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Pacific Media Network",
+    "region": "OC",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Fiji Times",
+    "region": "OC",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Scion",
+    "region": "OC",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "University of Auckland",
+    "region": "OC",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "NIWA",
+    "region": "OC",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "University of the South Pacific",
+    "region": "OC",
+    "league": "Science",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "All Blacks",
+    "region": "OC",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Oceania Football Confederation",
+    "region": "OC",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Pacific Games Council",
+    "region": "OC",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Open Newswire",
+    "region": "INT",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UN News",
+    "region": "INT",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UN Geneva",
+    "region": "INT",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Conversation Global",
+    "region": "INT",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Conversation Indonesia",
+    "region": "INT",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "The Conversation Brasil",
+    "region": "INT",
+    "league": "General",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UNESCO",
+    "region": "INT",
+    "league": "World",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UNICEF",
+    "region": "INT",
+    "league": "World",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UNDP",
+    "region": "INT",
+    "league": "World",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "World Bank",
+    "region": "INT",
+    "league": "World",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "International Labour Organization",
+    "region": "INT",
+    "league": "World",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "International Organization for Migration",
+    "region": "INT",
+    "league": "World",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "WHO",
+    "region": "INT",
+    "league": "Health",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "UNEP",
+    "region": "INT",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "WMO",
+    "region": "INT",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "FAO",
+    "region": "INT",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IEA",
+    "region": "INT",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IUCN",
+    "region": "INT",
+    "league": "Environment",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "FIFA",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "FIBA",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Olympics",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "International Paralympic Committee",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "World Aquatics",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "World Squash",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "ICC",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "WBSC",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "IHF",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "FIH",
+    "region": "INT",
+    "league": "Sports",
+    "status": "candidate",
+    "feed": "",
+    "rights": "",
+    "home": ""
+  },
+  {
+    "source": "Mongabay Indonesia — location feeds",
+    "region": "SEA",
+    "league": "Environment",
+    "status": "directory",
+    "feed": "",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/",
+    "home": "https://news.mongabay.com/locations/"
+  },
+  {
+    "source": "Mongabay Middle East — location feeds",
+    "region": "ME",
+    "league": "Environment",
+    "status": "directory",
+    "feed": "",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/",
+    "home": "https://news.mongabay.com/locations/"
+  },
+  {
+    "source": "Open Newswire — directory",
+    "region": "INT",
+    "league": "General",
+    "status": "directory",
+    "feed": "",
+    "rights": "https://www.opennewswire.org/about/",
+    "home": "https://feed.opennewswire.org/"
+  },
+  {
+    "source": "Mongabay Latin America — location feeds",
+    "region": "LA",
+    "league": "Environment",
+    "status": "directory",
+    "feed": "",
+    "rights": "https://news.mongabay.com/copyright/creative-commons/",
+    "home": "https://news.mongabay.com/locations/"
+  },
+  {
+    "source": "NOAA RSS directory",
+    "region": "NA",
+    "league": "Environment",
+    "status": "directory",
+    "feed": "",
+    "rights": "",
+    "home": "https://www.noaa.gov/rss-feeds"
+  },
+  {
+    "source": "科学网 RSS 目录",
+    "region": "CN",
+    "league": "Science",
+    "status": "directory",
+    "feed": "",
+    "rights": "",
+    "home": "https://www.sciencenet.cn/rss.aspx"
+  },
+  {
+    "source": "PIB RSS directory",
+    "region": "SA",
+    "league": "General",
+    "status": "directory",
+    "feed": "",
+    "rights": "https://www.pib.gov.in/ContentPage.aspx?lang=6&menuid=102&reg=17",
+    "home": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1"
+  }
+]
