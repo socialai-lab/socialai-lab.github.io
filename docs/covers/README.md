@@ -1,0 +1,1 @@
+Only add editorial images you own or are authorized to redistribute. Use small compressed WebP/JPEG/PNG files, ideally below 120 KB. Record image credit and rights when importing the article. No remote image requests, no participant uploads.

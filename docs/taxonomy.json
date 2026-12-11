@@ -1,0 +1,14 @@
+[
+ {"id":"Sports","zh":"体育","topics":[["NBA","NBA"],["CBA","CBA"],["EuroLeague","欧洲篮球"],["FIBA","国际篮球"],["WNBA","WNBA"],["NCAA","大学体育"],["Other basketball","其他篮球"],["Football","足球"],["Tennis","网球"],["Motorsport","赛车"],["Athletics","田径"],["Other sports","其他体育"]]},
+ {"id":"Science","zh":"科学","topics":[["Physics","物理"],["Space","航天"],["Biology","生命科学"],["Earth science","地球科学"]]},
+ {"id":"Technology","zh":"科技","topics":[["AI","人工智能"],["Robotics","机器人"],["Computing","计算"],["Communications","通信"],["Energy","能源"]]},
+ {"id":"Health","zh":"健康","topics":[["Public health","公共卫生"],["Medicine","医学"],["Exercise","运动健康"]]},
+ {"id":"Education","zh":"教育","topics":[["Learning","学习"],["Higher education","高等教育"],["Schools","学校"]]},
+ {"id":"Economy","zh":"经济","topics":[["Markets","市场"],["Work","就业"],["Industry","产业"]]},
+ {"id":"Environment","zh":"环境","topics":[["Climate","气候"],["Oceans","海洋"],["Conservation","生态保护"]]},
+ {"id":"World","zh":"全球事务","topics":[["International","国际事务"],["Public policy","公共政策"]]},
+ {"id":"Culture","zh":"文化","topics":[["Arts","艺术"],["Media","媒体"],["Entertainment","娱乐"]]},
+ {"id":"Community","zh":"社区","topics":[["Society","社会"],["Collaboration","协作"],["Daily life","日常生活"]]},
+ {"id":"Research","zh":"科研","topics":[["Methods","研究方法"],["Papers","论文"],["Ideas","研究构想"]]},
+ {"id":"General","zh":"其他","topics":[]}
+]
