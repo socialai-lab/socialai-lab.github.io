@@ -1,0 +1,8 @@
+[
+ {"enabled":false,"league":"NBA","source":"ESPN NBA","feed":"https://www.espn.com/espn/rss/nba/news","rights":""},
+ {"enabled":false,"league":"CBA","source":"Google News discovery (not official CBA)","feed":"https://news.google.com/rss/search?q=CBA%20basketball&hl=en-US&gl=US&ceid=US:en","rights":""},
+ {"enabled":false,"league":"EuroLeague","source":"TalkBasket","feed":"https://www.talkbasket.net/euroleague/feed","rights":""},
+ {"enabled":false,"league":"FIBA","source":"TalkBasket","feed":"https://www.talkbasket.net/fiba/feed","rights":""},
+ {"enabled":false,"league":"WNBA","source":"ESPN WNBA","feed":"https://www.espn.com/espn/rss/wnba/news","rights":""},
+ {"enabled":false,"league":"NCAA","source":"ESPN NCAA","feed":"https://www.espn.com/espn/rss/ncb/news","rights":""}
+]
