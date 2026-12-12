@@ -7,7 +7,13 @@
     "rights": "https://www.ungeneva.org/en/news-media/rss — explicitly permits displaying feed news; metadata only.",
     "home": "https://www.ungeneva.org/en/news-media/rss",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "auto": true,
+    "article_hosts": [
+      "www.ungeneva.org",
+      "ungeneva.org"
+    ],
+    "language": "en"
   },
   {
     "source": "SAnews — South Africa",
@@ -17,7 +23,8 @@
     "rights": "https://www.sanews.gov.za/content/user-policy — credit SAnews; metadata, human review.",
     "home": "https://www.sanews.gov.za/content/site-map",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "SAnews — Features",
@@ -27,7 +34,8 @@
     "rights": "https://www.sanews.gov.za/content/user-policy — credit SAnews; metadata, human review.",
     "home": "https://www.sanews.gov.za/content/site-map",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "PIB India — Press Releases",
@@ -37,7 +45,8 @@
     "rights": "https://www.pib.gov.in/ContentPage.aspx?lang=6&menuid=102&reg=17 — free reproduction of own material; third-party exceptions; metadata review.",
     "home": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Japan Digital Agency",
@@ -47,7 +56,8 @@
     "rights": "https://www.digital.go.jp/en/copyright-policy — PDL1.0 except exclusions; source attribution, metadata review.",
     "home": "https://www.digital.go.jp/rss",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "NASA JPL",
@@ -56,8 +66,8 @@
     "feed": "https://www.jpl.nasa.gov/feeds/news/",
     "rights": "https://www.nasa.gov/nasa-brand-center/images-and-media/ — NASA material subject to guidelines and third-party exclusions; metadata only.",
     "home": "https://www.jpl.nasa.gov/rss/",
-    "enabled": true,
-    "status": "configured"
+    "enabled": false,
+    "status": "candidate"
   },
   {
     "source": "NASA CNEOS",
@@ -67,17 +77,19 @@
     "rights": "https://www.nasa.gov/nasa-brand-center/images-and-media/ — metadata only; NASA guidelines and third-party exclusions.",
     "home": "https://cneos.jpl.nasa.gov/feed/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Agência Brasil — latest",
     "region": "LA",
     "league": "General",
     "feed": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
-    "rights": "https://agenciabrasil.ebc.com.br/sobre — journalistic reuse of own content with attribution; check partner exceptions and applicability to this platform.",
+    "rights": "https://www.gov.br/pt-br/servicos/acessar-noticias-em-tempo-real-gratuitamente — own news free; partner exclusions; metadata review.",
     "home": "https://agenciabrasil.ebc.com.br/feed/",
-    "enabled": false,
-    "status": "candidate"
+    "enabled": true,
+    "status": "configured",
+    "language": "pt"
   },
   {
     "source": "中国新闻网 — 滚动新闻",
@@ -212,16 +224,6 @@
   {
     "source": "TalkBasket",
     "region": "EU",
-    "league": "EuroLeague",
-    "feed": "https://www.talkbasket.net/euroleague/feed",
-    "rights": "",
-    "home": "",
-    "enabled": false,
-    "status": "candidate"
-  },
-  {
-    "source": "TalkBasket",
-    "region": "EU",
     "league": "FIBA",
     "feed": "https://www.talkbasket.net/fiba/feed",
     "rights": "",
@@ -337,7 +339,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — North America",
@@ -347,7 +350,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — Europe",
@@ -357,7 +361,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — Japan",
@@ -367,7 +372,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — India",
@@ -377,7 +383,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — Indonesia",
@@ -387,7 +394,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — Africa",
@@ -397,7 +405,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — Middle East",
@@ -407,7 +416,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — Latin America",
@@ -417,7 +427,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — Australia",
@@ -427,7 +438,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "Mongabay — Oceania",
@@ -437,7 +449,8 @@
     "rights": "https://news.mongabay.com/copyright/creative-commons/ — metadata with source link; no excerpts, full text, translation or imagery; review item rights.",
     "home": "https://news.mongabay.com/locations/",
     "enabled": true,
-    "status": "configured"
+    "status": "configured",
+    "language": "en"
   },
   {
     "source": "新华网",
@@ -4230,7 +4243,7 @@
   },
   {
     "source": "ICC",
-    "region": "SA",
+    "region": "INT",
     "league": "Sports",
     "status": "candidate",
     "feed": "",
@@ -5669,15 +5682,6 @@
     "home": ""
   },
   {
-    "source": "ICC",
-    "region": "INT",
-    "league": "Sports",
-    "status": "candidate",
-    "feed": "",
-    "rights": "",
-    "home": ""
-  },
-  {
     "source": "WBSC",
     "region": "INT",
     "league": "Sports",
@@ -5766,5 +5770,422 @@
     "feed": "",
     "rights": "https://www.pib.gov.in/ContentPage.aspx?lang=6&menuid=102&reg=17",
     "home": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1"
+  },
+  {
+    "source": "Global Voices — English",
+    "region": "INT",
+    "league": "Society",
+    "feed": "https://globalvoices.org/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/feeds/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "香港政府新闻公报 — 中文",
+    "region": "CN",
+    "league": "General",
+    "feed": "https://sc.isd.gov.hk/TuniS/www.info.gov.hk/gia/rss/general_zh.xml",
+    "rights": "https://data.gov.hk/en/terms-and-conditions — HKSAR Government, Information Services Department and DATA.GOV.HK; original metadata; third-party exclusions.",
+    "home": "https://data.gov.hk/en-data/dataset/hk-isd-gnmis-gnmis/resource/53e57257-eceb-4ad5-8528-031b8ab4f38e",
+    "enabled": true,
+    "status": "configured",
+    "language": "zh",
+    "auto": true,
+    "summary": true,
+    "article_hosts": [
+      "sc.isd.gov.hk",
+      "www.info.gov.hk"
+    ]
+  },
+  {
+    "source": "Hong Kong Government — English",
+    "region": "CN",
+    "league": "General",
+    "feed": "https://www.info.gov.hk/gia/rss/general_en.xml",
+    "rights": "https://data.gov.hk/en/terms-and-conditions — HKSAR Government, Information Services Department and DATA.GOV.HK; original metadata; third-party exclusions.",
+    "home": "https://data.gov.hk/en-data/dataset/hk-isd-gnmis-gnmis/resource/751b5a45-5c70-4ccb-9aff-d18fdcf2750e",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "auto": true,
+    "summary": true,
+    "article_hosts": [
+      "www.info.gov.hk"
+    ]
+  },
+  {
+    "source": "Global Voices — China",
+    "region": "CN",
+    "league": "Society",
+    "feed": "https://globalvoices.org/-/world/east-asia/china/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/world/east-asia/china/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Japan",
+    "region": "JP",
+    "league": "Society",
+    "feed": "https://globalvoices.org/-/world/east-asia/japan/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/world/east-asia/japan/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — South Korea",
+    "region": "KR",
+    "league": "Society",
+    "feed": "https://globalvoices.org/-/world/east-asia/south-korea/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/world/east-asia/south-korea/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Africa",
+    "region": "AF",
+    "league": "Society",
+    "feed": "https://globalvoices.org/-/world/sub-saharan-africa/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/world/sub-saharan-africa/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Latin America",
+    "region": "LA",
+    "league": "Society",
+    "feed": "https://globalvoices.org/-/world/latin-america/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/world/latin-america/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Western Europe",
+    "region": "EU",
+    "league": "Society",
+    "feed": "https://globalvoices.org/-/world/western-europe/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/world/western-europe/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Australia",
+    "region": "AU",
+    "league": "Society",
+    "feed": "https://globalvoices.org/-/world/oceania/australia/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/world/oceania/australia/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Breaking news",
+    "region": "INT",
+    "league": "Headlines",
+    "feed": "https://globalvoices.org/-/topics/breaking-news/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/topics/breaking-news/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Sports",
+    "region": "INT",
+    "league": "Sports",
+    "feed": "https://globalvoices.org/-/topics/sport/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/topics/sport/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Arts and culture",
+    "region": "INT",
+    "league": "Culture",
+    "feed": "https://globalvoices.org/-/topics/arts-culture/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/topics/arts-culture/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Economy and business",
+    "region": "INT",
+    "league": "Economy",
+    "feed": "https://globalvoices.org/-/topics/economics-business/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/topics/economics-business/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — Technology",
+    "region": "INT",
+    "league": "Technology",
+    "feed": "https://globalvoices.org/-/topics/technology/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://globalvoices.org/-/topics/technology/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "globalvoices.org"
+    ]
+  },
+  {
+    "source": "Global Voices — 简体中文",
+    "region": "INT",
+    "league": "Society",
+    "feed": "https://zhs.globalvoices.org/feed/",
+    "rights": "https://globalvoices.org/about/global-voices-attribution-policy/ — CC BY 3.0 for GV-created material; credit author; item exceptions; title/link only; review required.",
+    "home": "https://zhs.globalvoices.org/",
+    "enabled": true,
+    "status": "configured",
+    "language": "zh",
+    "translation": true,
+    "article_hosts": [
+      "zhs.globalvoices.org"
+    ]
+  },
+  {
+    "source": "UN Geneva — meeting summaries",
+    "region": "INT",
+    "league": "International",
+    "feed": "https://www.ungeneva.org/news-media/meeting-summaries-list/rss.xml",
+    "rights": "https://www.ungeneva.org/en/news-media/rss — permits site display of feed news; metadata only.",
+    "home": "https://www.ungeneva.org/en/news-media/rss",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "auto": true,
+    "article_hosts": [
+      "www.ungeneva.org",
+      "ungeneva.org"
+    ]
+  },
+  {
+    "source": "NSF — research news",
+    "region": "NA",
+    "league": "Science",
+    "feed": "https://www.nsf.gov/rss/rss_www_news.xml",
+    "rights": "https://www.nsf.gov/policies/digital — most own government text public domain; third-party exceptions; metadata review.",
+    "home": "https://www.nsf.gov/rss",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "www.nsf.gov",
+      "nsf.gov"
+    ]
+  },
+  {
+    "source": "NASA — news",
+    "region": "NA",
+    "league": "Space",
+    "feed": "https://www.nasa.gov/news-release/feed/",
+    "rights": "https://www.nasa.gov/nasa-brand-center/ — NASA-owned content subject to guidelines; third-party exclusions; metadata review.",
+    "home": "https://www.nasa.gov/rss-feeds/",
+    "enabled": true,
+    "status": "configured",
+    "language": "en",
+    "translation": true,
+    "article_hosts": [
+      "www.nasa.gov",
+      "nasa.gov"
+    ]
+  },
+  {
+    "source": "中国新闻网 — 社会",
+    "region": "CN",
+    "league": "Society",
+    "feed": "https://www.chinanews.com.cn/rss/society.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 财经",
+    "region": "CN",
+    "league": "Economy",
+    "feed": "https://www.chinanews.com.cn/rss/finance.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 生活",
+    "region": "CN",
+    "league": "Lifestyle",
+    "feed": "https://www.chinanews.com.cn/rss/life.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 健康",
+    "region": "CN",
+    "league": "Health",
+    "feed": "https://www.chinanews.com.cn/rss/jk.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 大湾区",
+    "region": "CN",
+    "league": "General",
+    "feed": "https://www.chinanews.com.cn/rss/dwq.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 文娱",
+    "region": "CN",
+    "league": "Entertainment",
+    "feed": "https://www.chinanews.com.cn/rss/culture.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 体育",
+    "region": "CN",
+    "league": "Sports",
+    "feed": "https://www.chinanews.com.cn/rss/sports.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 教育",
+    "region": "CN",
+    "league": "Education",
+    "feed": "https://www.chinanews.com.cn/rss/edu.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 国际",
+    "region": "CN",
+    "league": "International",
+    "feed": "https://www.chinanews.com.cn/rss/world.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "中国新闻网 — 法治",
+    "region": "CN",
+    "league": "Society",
+    "feed": "https://www.chinanews.com.cn/rss/fz.xml",
+    "rights": "https://www.chinanews.com/common/footer/law.shtml — written permission required; DO NOT enable without authorization.",
+    "home": "https://www.chinanews.com/rss/",
+    "enabled": false,
+    "status": "candidate",
+    "language": "zh"
+  },
+  {
+    "source": "阮一峰 — 科技爱好者周刊",
+    "region": "CN",
+    "league": "Technology",
+    "feed": "https://www.ruanyifeng.com/blog/atom.xml",
+    "rights": "https://www.ruanyifeng.com/blog/2020/02/weekly-issue-95.html — weekly original items CC BY-NC-ND 3.0; noncommercial only, individual item review; no translation.",
+    "home": "https://www.ruanyifeng.com/blog/weekly/index.html",
+    "enabled": true,
+    "status": "configured",
+    "language": "zh",
+    "weekly": true,
+    "article_hosts": [
+      "www.ruanyifeng.com",
+      "ruanyifeng.com"
+    ]
   }
 ]
